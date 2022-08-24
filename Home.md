@@ -12,8 +12,8 @@ if you use Windows u need to install python
 3. then type **python3** or **create file python**
 4. then fill the file with code like this
 ```
-from start import startupgradepip
-startupgradepip()
+import uppip
+uppip.startupgradepip()
 ```
 
 ### Linux
@@ -24,9 +24,19 @@ if you use Linux you need to install python
 4. then type **python3** or **create file python**
 5. then fill the file with code like this
 ```
-from start import startupgradepip
-startupgradepip()
+import uppip
+uppip.startupgradepip()
 ```
 # Tested On Linux
-![image](https://user-images.githubusercontent.com/62522733/186254087-7193a993-6d95-4ec1-b08a-d5964315c7c3.png)
+```
+sudo pip3 install upgrade-pip
+```
 
+![sudo pip3 install upgrade-pip](https://user-images.githubusercontent.com/62522733/186385553-6ba56a0f-5338-4f9f-aa11-26d98d009580.png)
+
+```
+import uppip
+uppip.startupgradepip()
+```
+
+![import uppip](https://user-images.githubusercontent.com/62522733/186386192-4d3f1201-037f-4f74-aff6-de64962d1671.png)
